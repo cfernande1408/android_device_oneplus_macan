@@ -74,7 +74,3 @@ $(call inherit-product, device/oneplus/sm8850-common/common.mk)
 
 # Inherit from the proprietary files makefile.
 $(call inherit-product, vendor/oneplus/macan/macan-vendor.mk)
-
-# Camera
-PRODUCT_PACKAGES += \
-    android.hardware.camera.provider-V3-ndk.vendor
