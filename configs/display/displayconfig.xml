@@ -259,6 +259,21 @@
             <nits>783.5480</nits>
         </point>
     </screenBrightnessMap>
+    <!-- Stock temperature limit nits at the skin thermal status thresholds -->
+    <thermalThrottling>
+        <brightnessThrottlingMap>
+            <brightnessThrottlingPoint>
+                <!-- 250 nits -->
+                <thermalStatus>light</thermalStatus>
+                <brightness>0.594684</brightness>
+            </brightnessThrottlingPoint>
+            <brightnessThrottlingPoint>
+                <!-- 100 nits -->
+                <thermalStatus>severe</thermalStatus>
+                <brightness>0.392791</brightness>
+            </brightnessThrottlingPoint>
+        </brightnessThrottlingMap>
+    </thermalThrottling>
 
     <highBrightnessMode enabled="true">
         <transitionPoint>0.858539</transitionPoint>
