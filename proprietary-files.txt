@@ -1088,7 +1088,7 @@ odm/lib64/libzlib.so
 odm/lib64/vendor.oplus.hardware.camera.aon-service-impl.so
 odm/lib64/vendor.oplus.hardware.camera_rfi-V1-service-impl.so
 odm/lib64/vendor.oplus.hardware.sendextcamcmd-V1-service-impl.so
-vendor/bin/hw/vendor.qti.camera.provider-service_64;DISABLE_DEPS
+vendor/bin/hw/vendor.qti.camera.provider-service_64
 vendor/etc/init/vendor.qti.camera.provider-service_64.rc
 vendor/etc/vintf/manifest/vendor.qti.camera.aon-impl.xml
 vendor/etc/vintf/manifest/vendor.qti.camera.offlinecamera-impl.xml
