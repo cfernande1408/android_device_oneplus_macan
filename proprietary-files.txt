@@ -1787,9 +1787,16 @@ odm/firmware/ufs/SKhynix-HN8T271EJKX152.bin
 odm/firmware/ufs/move_target_ufs_fw_to_oplusreserve1.sh
 odm/firmware/ufs/ufs_version_config.xml
 
-# Vibrator - from OnePlus 12 CPH2573_11_F.43
-odm/etc/aac_richtap.config|f3e17a5e333ef10af8be3dc0f1ddb889e133c05d
-odm/lib64/libaacvibrator.so:vendor/lib64/libaacvibrator.so
+# Vibrator
+odm/bin/hw/vendor.oplus.hardware.vibrator-service
+odm/etc/init/vibrator-default.rc
+odm/etc/vintf/manifest/vibrator-default.xml
+odm/lib64/libaacvibrator.so;MODULE_SUFFIX=_odm
+odm/lib64/liboplusvibratoreffect.so;MODULE_SUFFIX=_odm
+odm/lib64/libsivibrator.so
+odm/lib64/vendor.aac.hardware.richtap.vibrator-V2-ndk.so
+odm/lib64/vendor.oplus.hardware.oplusvibrator-V2-ndk.so
+odm/lib64/vendor.oplus.hardware.vibrator-V1-ndk.so
 
 # Vibrator firmware
 odm/firmware/aw8697_haptic.bin

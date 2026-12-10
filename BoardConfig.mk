@@ -34,3 +34,6 @@ include vendor/oneplus/macan/BoardConfigVendor.mk
 
 # Reboot on kernel panic instead of hanging in crash dump mode
 BOARD_KERNEL_CMDLINE += qcom_dload_mode.download_mode=0
+
+# SEPolicy
+BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor

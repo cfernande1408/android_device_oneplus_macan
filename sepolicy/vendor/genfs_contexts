@@ -1,0 +1,1 @@
+genfscon sysfs /devices/platform/soc/19c0000.qcom,qupv3_3_geni_se/1980000.i2c/i2c-16/16-005a/leds/vibrator u:object_r:sysfs_vibrator:s0
