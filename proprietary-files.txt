@@ -1816,3 +1816,6 @@ odm/firmware/uff_face.mdt
 
 # Sensors (FusionLight)
 my_product/etc/fusionlight_profile/fusionlight_Main_2_3.json:odm/etc/fusionlight_profile/fusionlight_Main_2_3.json
+
+# Touch - own HAL, the sm8850-common one from COS 11.C.80 crashes on macan
+odm/bin/hw/vendor-oplus-hardware-touch-V2-hbp5-service:odm/bin/hw/vendor-oplus-hardware-touch-V2-hbp5-service-macan;OVERRIDES=vendor-oplus-hardware-touch-V2-hbp5-service
