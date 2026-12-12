@@ -4,12 +4,12 @@
         <density>
             <height>2376</height>
             <width>1080</width>
-            <density>450</density>
+            <density>458</density>
         </density>
         <density>
             <height>2800</height>
             <width>1272</width>
-            <density>560</density>
+            <density>540</density>
         </density>
     </densityMapping>
 
