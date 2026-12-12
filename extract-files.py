@@ -47,6 +47,12 @@ lib_fixups: lib_fixups_user_type = {
 }
 
 blob_fixups: blob_fixups_user_type = {
+    (
+        'vendor/lib64/camera/components/com.qti.node.fd.so',
+        'vendor/lib64/hw/camera.qcom.core.so',
+        'vendor/lib64/libcamxdumpinforecorder.so',
+    ): blob_fixup()
+        .replace_needed('libtinyxml2.so', 'libtinyxml2-v36.so'),
     'odm/bin/hw/vendor-oplus-hardware-touch-V2-hbp5-service-macan': blob_fixup()
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v36.so'),
     'odm/etc/camera/CameraHWConfiguration.config': blob_fixup()
