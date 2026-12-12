@@ -941,6 +941,7 @@ odm/lib64/bm6a81v08s14n80.bin
 odm/lib64/bm6a81v08s14n83.bin
 odm/lib64/bm6a81v08s14n85.bin
 odm/lib64/bm6a81v08s14n86.bin
+odm/lib64/hw/camera.oemlayer.v2.so
 odm/lib64/camera.oemlayer.adapter.so
 odm/lib64/camera.oemlayer.healthmonitor.so
 odm/lib64/camera.oemlayer.logger.so
