@@ -1813,3 +1813,6 @@ odm/firmware/uff_face.b06
 odm/firmware/uff_face.b07
 odm/firmware/uff_face.b08
 odm/firmware/uff_face.mdt
+
+# Sensors (FusionLight)
+my_product/etc/fusionlight_profile/fusionlight_Main_2_3.json:odm/etc/fusionlight_profile/fusionlight_Main_2_3.json
