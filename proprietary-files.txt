@@ -1586,6 +1586,7 @@ odm/etc/PanelChaplin/Lut3D_312
 odm/etc/PanelChaplin/panelchaplin
 odm/etc/display/qdcm_calib_data_AA607_P_7_A0020_dsc_cmd_mode_panel.json
 odm/etc/sdm_display_resolution_extn.xml
+odm/etc/static_lut_bt2020_to_sRGB_mm.cube
 vendor/etc/ltm_config_AA607_P_7_A0020_dsc_cmd_mode_panel.xml
 
 # Dolby Vision
