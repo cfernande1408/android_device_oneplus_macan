@@ -48,6 +48,14 @@ lib_fixups: lib_fixups_user_type = {
 
 blob_fixups: blob_fixups_user_type = {
     (
+        'vendor/lib64/com.qti.qseeaon.so',
+        'vendor/lib64/com.qti.qseeutils.so',
+        'vendor/lib64/hw/camera.qcom.core.so',
+        'vendor/lib64/libqshcamera_sensinghubapi.so',
+        'vendor/lib64/libqshutils.so',
+    ): blob_fixup()
+        .replace_needed('libsensinghubapi.so', 'libsensinghubapi-macan.so'),
+    (
         'vendor/lib64/camera/components/com.qti.node.fd.so',
         'vendor/lib64/hw/camera.qcom.core.so',
         'vendor/lib64/libcamxdumpinforecorder.so',
