@@ -57,10 +57,6 @@ $(call soong_config_set_bool,OPLUS_SENSORS,ENABLE_FUSIONLIGHT,true)
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
 
-# Touch
-PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/init/vendor-oplus-hardware-touch-V2-hbp5-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor-oplus-hardware-touch-V2-hbp5-service.rc
-
 # Telephony
 PRODUCT_PACKAGES += \
     OplusEsimSwitcher \
