@@ -1,5 +1,5 @@
 ## All proprietary files from this list, unless pinned and noted otherwise,
-## are from OnePlus 15R (CPH2769_16.0.10.600(EX01)).
+## are from OnePlus 15R (CPH2769_17.0.1.200(EX01)).
 
 # ACDB
 odm/etc/acdbdata/FTM/acdb_cal.acdb
@@ -209,7 +209,6 @@ odm/etc/camera/basictone/vig/VigTab_Main
 odm/etc/camera/basictone/vig/VigTab_Tele
 odm/etc/camera/basictone/vig/VigTab_UTele
 odm/etc/camera/basictone/vig/VigTab_Wide
-odm/etc/camera/cfr_bin/CFR_OPlus_EF017_UW_snapshot.bin
 odm/etc/camera/cfr_bin/CFR_macanExMain.bin
 odm/etc/camera/cfr_bin/CFR_macanExWide.bin
 odm/etc/camera/cfr_bin/CFR_macanMain.bin
@@ -994,6 +993,7 @@ odm/lib64/libSpecRecon.so
 odm/lib64/libSuperRaw.so
 odm/lib64/libUpScale.so
 odm/lib64/libVideoAIProc.so
+odm/lib64/libVideoFaceLUT.so
 odm/lib64/libVideoMLFT.so
 odm/lib64/libWaterMark.so
 odm/lib64/lib_geofencing.so
@@ -1060,6 +1060,7 @@ odm/lib64/libmpbase.so
 odm/lib64/libmsnativefilter.so
 odm/lib64/libmvgcommon.so
 odm/lib64/libmvgfusion.so
+odm/lib64/libocam_hmbird.so
 odm/lib64/libocce3a.so
 odm/lib64/libocompression.so
 odm/lib64/libomp.so

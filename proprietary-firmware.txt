@@ -1,5 +1,5 @@
 ## All proprietary files from this list, unless pinned and noted otherwise,
-## are from OnePlus 15R (CPH2767_16.0.10.500(EX01)).
+## are from OnePlus 15R (CPH2769_17.0.1.200(EX01)).
 
 abl.img;AB
 aop.img;AB
