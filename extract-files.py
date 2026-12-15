@@ -50,14 +50,6 @@ blob_fixups: blob_fixups_user_type = {
     'odm/vendor/etc/wifi/WCNSS_qcom_cfg.ini': blob_fixup()
         .regex_replace(r'(wlm_latency_flags_ultralow =)0x180c83', r'\g<1>0x180c82'),
     (
-        'vendor/lib64/com.qti.qseeaon.so',
-        'vendor/lib64/com.qti.qseeutils.so',
-        'vendor/lib64/hw/camera.qcom.core.so',
-        'vendor/lib64/libqshcamera_sensinghubapi.so',
-        'vendor/lib64/libqshutils.so',
-    ): blob_fixup()
-        .replace_needed('libsensinghubapi.so', 'libsensinghubapi-macan.so'),
-    (
         'vendor/lib64/camera/components/com.qti.node.fd.so',
         'vendor/lib64/hw/camera.qcom.core.so',
         'vendor/lib64/libcamxdumpinforecorder.so',

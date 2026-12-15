@@ -1817,6 +1817,3 @@ odm/firmware/uff_face.mdt
 
 # Sensors (FusionLight)
 my_product/etc/fusionlight_profile/fusionlight_Main_2_3.json:odm/etc/fusionlight_profile/fusionlight_Main_2_3.json
-
-# Sensing hub API - camera blobs need the CPH2769 one, the sm8850-common one from COS 11.C.80 has bigger OIS messages
-vendor/lib64/libsensinghubapi.so:vendor/lib64/libsensinghubapi-macan.so;FIX_SONAME
