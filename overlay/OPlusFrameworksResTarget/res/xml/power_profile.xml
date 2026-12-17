@@ -108,39 +108,56 @@
     <array name="cpu.core_speeds.cluster0">
         <value>384000</value>
         <value>556800</value>
-        <value>748800</value>
-        <value>960000</value>
+        <value>691200</value>
+        <value>806400</value>
+        <value>902400</value>
+        <value>1036800</value>
         <value>1152000</value>
-        <value>1363200</value>
+        <value>1267200</value>
+        <value>1401600</value>
         <value>1555200</value>
-        <value>1785600</value>
-        <value>1996800</value>
-        <value>2227200</value>
-        <value>2400000</value>
-        <value>2745600</value>
-        <value>2918400</value>
-        <value>3072000</value>
+        <value>1651200</value>
+        <value>1747200</value>
+        <value>1900800</value>
+        <value>2016000</value>
+        <value>2188800</value>
+        <value>2265600</value>
+        <value>2361600</value>
+        <value>2476800</value>
+        <value>2611200</value>
+        <value>2707200</value>
+        <value>2841600</value>
+        <value>3033600</value>
+        <value>3129600</value>
         <value>3321600</value>
-        <value>3532800</value>
     </array>
 
     <array name="cpu.core_speeds.cluster1">
-        <value>614400</value>
+        <value>384000</value>
+        <value>556800</value>
+        <value>806400</value>
+        <value>921600</value>
         <value>1017600</value>
-        <value>1401600</value>
-        <value>1689600</value>
-        <value>1958400</value>
-        <value>2246400</value>
-        <value>2438400</value>
-        <value>2649600</value>
+        <value>1152000</value>
+        <value>1248000</value>
+        <value>1382400</value>
+        <value>1497600</value>
+        <value>1651200</value>
+        <value>1862400</value>
+        <value>1996800</value>
+        <value>2112000</value>
+        <value>2227200</value>
+        <value>2476800</value>
+        <value>2688000</value>
         <value>2841600</value>
-        <value>3072000</value>
-        <value>3283200</value>
-        <value>3513600</value>
+        <value>2995200</value>
+        <value>3091200</value>
+        <value>3244800</value>
+        <value>3436800</value>
+        <value>3532800</value>
+        <value>3648000</value>
+        <value>3724800</value>
         <value>3801600</value>
-        <value>4089600</value>
-        <value>4204800</value>
-        <value>4320000</value>
   </array>
 
   <!-- Current at each CPU speed for cluster 0, as per 'cpu.speeds.cluster0'.
@@ -149,42 +166,59 @@
   <array name="cpu.core_power.cluster0">
         <value>20.7</value>
         <value>27.2</value>
-        <value>40.4</value>
-        <value>42.7</value>
+        <value>37.4</value>
+        <value>41.2</value>
+        <value>42.0</value>
+        <value>45.4</value>
         <value>51.7</value>
-        <value>63.5</value>
+        <value>58.1</value>
+        <value>65.5</value>
         <value>73.3</value>
-        <value>91.9</value>
-        <value>109.0</value>
-        <value>128.1</value>
-        <value>156.7</value>
-        <value>215.3</value>
-        <value>268.2</value>
-        <value>328.3</value>
+        <value>80.4</value>
+        <value>88.7</value>
+        <value>101.2</value>
+        <value>110.5</value>
+        <value>124.1</value>
+        <value>133.2</value>
+        <value>150.0</value>
+        <value>168.7</value>
+        <value>189.4</value>
+        <value>206.9</value>
+        <value>242.3</value>
+        <value>314.8</value>
+        <value>343.8</value>
         <value>387.6</value>
-        <value>455.2</value>
   </array>
 
   <!-- Current at each CPU speed for cluster 1, as per 'cpu.speeds.cluster1'.
        Like cpu.speeds.cluster1, there must be one of these present for
        each heterogeneous CPU cluster. -->
   <array name="cpu.core_power.cluster1">
-        <value>65.8</value>
+        <value>56.5</value>
+        <value>63.4</value>
+        <value>73.5</value>
+        <value>79.7</value>
         <value>85.8</value>
-        <value>126.2</value>
-        <value>168.6</value>
-        <value>206.2</value>
-        <value>260.8</value>
-        <value>303.7</value>
-        <value>357.1</value>
+        <value>97.1</value>
+        <value>107.3</value>
+        <value>123.8</value>
+        <value>139.4</value>
+        <value>162.9</value>
+        <value>192.1</value>
+        <value>212.6</value>
+        <value>233.6</value>
+        <value>256.8</value>
+        <value>312.9</value>
+        <value>367.5</value>
         <value>411.8</value>
-        <value>495.0</value>
-        <value>592.5</value>
-        <value>724.0</value>
+        <value>464.9</value>
+        <value>502.9</value>
+        <value>573.2</value>
+        <value>674.2</value>
+        <value>738.6</value>
+        <value>850.3</value>
+        <value>937.1</value>
         <value>1017.7</value>
-        <value>1260.7</value>
-        <value>1365.0</value>
-        <value>1475.0</value>
   </array>
 
 
