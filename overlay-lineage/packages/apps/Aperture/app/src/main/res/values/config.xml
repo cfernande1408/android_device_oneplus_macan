@@ -1,14 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-     SPDX-FileCopyrightText: 2022 The LineageOS Project
+     SPDX-FileCopyrightText: The LineageOS Project
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Enable auxiliary cameras selector. -->
-    <bool name="config_enableAuxCameras">true</bool>
-
-    <!-- List of ID of auxiliary cameras that must be ignored by the app. -->
-     <string-array name="config_ignoredAuxCameraIds">
-         <item>0</item>
-     </string-array>
+    <!-- An array of triplets made of (camera ID, approximate zoom ratio, exact zoom ratio).
+         These values will be added to the lens selector if one or more cameras uses the
+         multi-camera API to let the user select which lens to use. -->
+    <string-array translatable="false" name="config_logicalZoomRatios">
+        <item>0</item> <item>0.6</item> <item>0.60000002</item>
+        <item>0</item> <item>1.0</item> <item>1.0</item>
+        <item>0</item> <item>2.0</item> <item>2.0</item>
+        <item>1</item> <item>1.0</item> <item>1.0</item>
+    </string-array>
 </resources>
